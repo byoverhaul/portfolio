@@ -11,7 +11,7 @@ export const siteUrl = import.meta.env.SITE
 export const defaultOgImage = withBase('og-image.png')
 
 export const socialLinks = {
-  github: 'https://github.com/rifkifajarramadhani',
+  github: 'https://github.com/byoverhaul',
   linkedin: 'https://www.linkedin.com/in/rifkifajarramadhani/',
   email: 'mailto:rifkid56@gmail.com',
 }

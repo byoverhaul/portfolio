@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  site: 'https://rifkifajarramadhani.github.io',
+  site: 'https://byoverhaul.github.io',
   base: '/portfolio',
   integrations: [react(), sitemap()],
   vite: {
